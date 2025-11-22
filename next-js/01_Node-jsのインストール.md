@@ -23,7 +23,7 @@ Scoop のインストール方法は[こちら](../package-manager/02_scoop.md)�
 scoop install nvm
 ```
 
-### MacOS の場合
+### macOS の場合
 
 ```bash
 brew install nvm
